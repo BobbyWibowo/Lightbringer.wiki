@@ -6,7 +6,7 @@
 - [ ] Unit conversion command
 - [ ] Currency conversion command
 - [ ] Improve `apidocs` command (search feature, etc.)
-- [ ] Add an option to `userinfo` command to show list of mutual guilds
+- [x] Add an option to `userinfo` command to show list of mutual guilds
 - [ ] Weather command
 - [ ] Weave command (inserts certain emoji in between words of the input text)
 - [ ] ...
