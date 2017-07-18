@@ -1,6 +1,7 @@
 - [ ] Log users' usernames into the storage then integrate them to `userinfo` command (some kind of "aliases" field)
 - [ ] Improve security of `eval` command (token/path masking and recursion detector)
-- [ ] `kick`, `ban` and `punish` commands (configurable punishment role for each guild?)
+- [x] `kick` and `ban` commands
+- [ ] `punish` command (configurable punishment role for each guild?)
 - [x] Command to mark all guilds as read
 - [ ] Basic math command
 - [ ] Unit conversion command
