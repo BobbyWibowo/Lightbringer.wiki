@@ -3,9 +3,9 @@
 - [x] `kick` and `ban` commands
 - [ ] `punish` command (configurable punishment role for each guild?)
 - [x] Command to mark all guilds as read
-- [ ] Basic math command
+- [x] Basic math command
 - [ ] Unit conversion command
-- [ ] Currency conversion command
+- [x] Currency conversion command
 - [ ] Improve `apidocs` command (search feature, etc.)
 - [x] Add an option to `userinfo` command to show list of mutual guilds
 - [x] Weather command
