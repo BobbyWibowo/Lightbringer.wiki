@@ -9,5 +9,6 @@
 - [x] Add an option to `userinfo` command to show list of mutual guilds
 - [x] Weather command
 - [x] Weave command (inserts certain emoji in between words of the input text)
+- [ ] Toggle debug mode (will suppress stack information on errors when the mode is turned off)
 - [ ] ...
 > This list has no particular order of priority
